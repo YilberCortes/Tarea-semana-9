@@ -1,0 +1,25 @@
+Sistema operativo
+    Es el espacio que administra los recursos del computador y que nos
+    permite ejecutar programas, gestiona archivos, usuario, y resumiendo
+    es lo que usamos para trabajar y crear
+    
+
+Node.js
+    Es un espacio de ejecución que permite ejecutar código JavaScript
+    fuera del navegador. Nos ayuda a crear servidores y aplicaciones web.
+
+Aplicación server.js
+    Es el archivo donde se define los parametros del servidor. Contiene
+    las rutas y funciones que reciben y guardan solicitudes y luego las
+    envia como respuesta a los usuarios.
+
+Puerto
+    Es un punto de comunicación que permite acceder a una aplicación
+    o servicio. Por ejemplo, el puerto 3000 se usa frecuentemente en
+    ejercicios de prueba. Hay muchos más, y cada uno tiene funciones
+    predeterminadas o se pueden modificar.
+
+Logs
+    Son registros que almacenan información en la aplicación o el
+    sistema. Ayudan a monitorear el funcionamiento y a identificar
+    errores.

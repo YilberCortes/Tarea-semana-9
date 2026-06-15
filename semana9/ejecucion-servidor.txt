@@ -1,0 +1,16 @@
+Qué ocurre cuando ejecutas node server.js?
+El servidor local se activa en el puerto 3000 que está configurado
+en el mismo server.js
+
+Qué mensaje aparece en la terminal?
+Debe apaecer el mensaje "Servidor ejecutandose en puerto 3000"
+
+Qué sucede cuando visitas la ruta /estado?
+Cuando vamos al enlace aparece el mensaje:
+ {
+  "estado": "Servidor funcionando",
+  "servicio": "API comunitaria"
+}
+
+Lo que significa que se recibio y se envio la informacion
+correctamente
